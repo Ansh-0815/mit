@@ -1,2 +1,1 @@
-# mit
-kuch b
+# Streamlit Gen-AI Project with Gemini AI
